@@ -1,0 +1,15 @@
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\bin\Debug\net6.0\SimpleCSharpConsoleApp.exe
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\bin\Debug\net6.0\SimpleCSharpConsoleApp.deps.json
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\bin\Debug\net6.0\SimpleCSharpConsoleApp.runtimeconfig.json
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\bin\Debug\net6.0\SimpleCSharpConsoleApp.dll
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\bin\Debug\net6.0\SimpleCSharpConsoleApp.pdb
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.csproj.AssemblyReference.cache
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.AssemblyInfoInputs.cache
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.AssemblyInfo.cs
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.csproj.CoreCompileInputs.cache
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.dll
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\refint\SimpleCSharpConsoleApp.dll
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.pdb
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\SimpleCSharpConsoleApp.genruntimeconfig.cache
+C:\Students\ISs-31.1\VisualStudioCode\SimpleCSharpConsoleApp\obj\Debug\net6.0\ref\SimpleCSharpConsoleApp.dll

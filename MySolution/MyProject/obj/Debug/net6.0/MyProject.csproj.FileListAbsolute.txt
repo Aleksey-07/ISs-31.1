@@ -1,0 +1,12 @@
+C:\Students\ISs-31.1\MySolution\MyProject\bin\Debug\net6.0\MyProject.deps.json
+C:\Students\ISs-31.1\MySolution\MyProject\bin\Debug\net6.0\MyProject.dll
+C:\Students\ISs-31.1\MySolution\MyProject\bin\Debug\net6.0\MyProject.pdb
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.csproj.AssemblyReference.cache
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.AssemblyInfoInputs.cache
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.AssemblyInfo.cs
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.csproj.CoreCompileInputs.cache
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.dll
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\refint\MyProject.dll
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\MyProject.pdb
+C:\Students\ISs-31.1\MySolution\MyProject\obj\Debug\net6.0\ref\MyProject.dll
